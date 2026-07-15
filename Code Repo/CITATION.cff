@@ -1,0 +1,55 @@
+cff-version: 1.2.0
+
+message: >
+  If you use this software or experimental pipeline in your research,
+  please cite both the accompanying manuscript and this software package.
+
+title: "OccuNet: Ocular Disease Prediction using Deep Neural Networks - Experimental Pipeline and Reproducibility Package"
+
+type: software
+
+authors:
+  - family-names: "Tekal Sreedhar"
+    given-names: "Pooja"
+
+  - family-names: "Kadappa"
+    given-names: "Vijayakumar"
+
+  - family-names: "Reddy Sirigiri"
+    given-names: "Divijendranath"
+
+  - family-names: "Doddapoojari Veerabhaskar"
+    given-names: "Rajeshwari Devi"
+
+  - family-names: "Kempusagara Ramesh"
+    given-names: "Niteesh"
+
+
+abstract: >
+  This repository contains the complete experimental pipeline used for the
+  revised OccuNet study on ocular disease classification using the ODIR-5K
+  dataset. It includes patient-level fold generation, preprocessing,
+  training notebooks, baseline model implementations, consolidated analyses,
+  statistical evaluation, publication-ready tables, and figures.
+
+keywords:
+  - ODIR-5K
+  - OccuNet
+  - Deep Learning
+  - Ocular Disease Classification
+  - Medical Image Analysis
+  - Fundus Imaging
+  - Computer Vision
+  - TensorFlow
+  - Keras
+  - Patient-Level Cross Validation
+
+license: MIT
+
+repository-code: https://github.com/niteesh342692/OccuNet-Repo
+
+url: https://github.com/niteesh342692/OccuNet-Repo
+
+version: "2.0"
+
+date-released: 2026-07-15

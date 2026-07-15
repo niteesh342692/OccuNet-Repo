@@ -1,0 +1,28 @@
+
+Final Results Summary
+
+The revised experimental protocol employed patient-level 5-fold cross-validation,
+with train, validation, and test partitions generated before any data augmentation.
+Data augmentation was applied only to the training subset within each fold, thereby
+eliminating patient-level data leakage.
+
+A total of seven deep learning models were evaluated under the same experimental
+protocol: OccuNet, OccuNet + Attention, OccuNet + Class Weight, ResNet50,
+EfficientNetB0, MobileNetV3, and ShuffleNetV2.
+
+Among the evaluated models, ResNet50 achieved the highest mean test
+accuracy of 0.4925 ± 0.0145.
+
+The highest macro F1-score was achieved by EfficientNetB0
+(0.3559 ± 0.0137).
+
+The highest weighted F1-score was achieved by ResNet50
+(0.4190 ± 0.0222).
+
+The OccuNet variants incorporating attention and class weighting did not improve
+overall performance compared with the strongest baseline CNN models under the
+revised patient-level evaluation protocol.
+
+All models were trained and evaluated using the identical frozen train,
+validation, and test fold CSVs, ensuring a fair and reproducible comparison
+under identical patient-level data partitions.

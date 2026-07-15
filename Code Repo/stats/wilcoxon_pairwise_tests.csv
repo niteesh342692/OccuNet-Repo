@@ -1,0 +1,11 @@
+Model A,Model B,Statistic,p-value
+OccuNet,OccuNet + Attention,5.0,0.625
+OccuNet,ResNet50,0.0,0.0625
+OccuNet,MobileNetV3,0.0,0.0625
+OccuNet,ShuffleNetV2,6.0,0.8125
+OccuNet + Attention,ResNet50,0.0,0.0625
+OccuNet + Attention,MobileNetV3,0.0,0.0625
+OccuNet + Attention,ShuffleNetV2,3.0,0.3125
+ResNet50,MobileNetV3,0.0,0.0625
+ResNet50,ShuffleNetV2,0.0,0.0625
+MobileNetV3,ShuffleNetV2,0.0,0.0625

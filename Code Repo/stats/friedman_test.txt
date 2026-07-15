@@ -1,0 +1,4 @@
+Friedman Test on Fold-wise Test Accuracy
+Models: ['OccuNet', 'OccuNet + Attention', 'ResNet50', 'MobileNetV3', 'ShuffleNetV2']
+Statistic: 16.159999999999997
+p-value: 0.002811813001601129
